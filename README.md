@@ -12,6 +12,18 @@ across projects and machines.
 | [vinea](https://github.com/mcurses/vinea) | Boards that agents fill and people read, drawn in one design in a macOS app, a browser and on a phone. |
 | [vlow](https://github.com/mcurses/vlow) | Meeting transcripts processed in the EU, and dictation that stays on your Mac. |
 
+## Set it up with your agent
+
+Give your coding agent this line:
+
+```
+Read https://github.com/mcurses/ensemble/blob/main/AGENTS.md and set up the Ensemble tools on this machine.
+```
+
+[AGENTS.md](AGENTS.md) tells the agent to read each tool's own install instructions, to show you its plan before it
+installs anything, and to leave to you what is yours: permissions, keys and `vigil setup`. You can also install each
+tool by hand from its README.
+
 ## How they fit together
 
 - **meum** is where the sessions live. It shows which agent works, which waits for you and which is done.
